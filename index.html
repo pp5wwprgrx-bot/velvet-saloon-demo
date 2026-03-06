@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Velvet Glow Salon</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:black;
+    color:white;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hero Section */
+
+.hero{
+    height:80vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:48px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* Services */
+
+.services{
+    padding:60px;
+    text-align:center;
+}
+
+.services-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+.service-box{
+    width:250px;
+    padding:25px;
+    border-radius:10px;
+    background:#f4f4f4;
+}
+
+/* Team */
+
+.team{
+    background:#fafafa;
+    padding:60px;
+    text-align:center;
+}
+
+.team-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.member{
+    width:200px;
+}
+
+/* Booking */
+
+.booking{
+    padding:60px;
+    text-align:center;
+}
+
+.booking input{
+    display:block;
+    width:300px;
+    padding:10px;
+    margin:10px auto;
+}
+
+.booking button{
+    padding:10px 20px;
+    background:black;
+    color:white;
+    border:none;
+}
+
+/* Footer */
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile */
+
+@media (max-width:768px){
+
+.services-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.team-container{
+    flex-direction:column;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+<h2>Velvet Glow</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Services</a></li>
+<li><a href="#">Team</a></li>
+<li><a href="#">Booking</a></li>
+</ul>
+
+</div>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div>
+<h1>Velvet Glow Salon</h1>
+<p>Luxury Beauty & Hair Experience</p>
+</div>
+
+</section>
+
+<!-- Services -->
+
+<section class="services">
+
+<h2>Our Services</h2>
+
+<div class="services-container">
+
+<div class="service-box">
+<h3>Hair Styling</h3>
+<p>Professional haircut and styling.</p>
+</div>
+
+<div class="service-box">
+<h3>Makeup</h3>
+<p>Bridal and party makeup services.</p>
+</div>
+
+<div class="service-box">
+<h3>Nail Care</h3>
+<p>Manicure and pedicure treatments.</p>
+</div>
+
+<div class="service-box">
+<h3>Spa</h3>
+<p>Relaxing facial and spa therapies.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Team -->
+
+<section class="team">
+
+<h2>Our Experts</h2>
+
+<div class="team-container">
+
+<div class="member">
+<h4>Emma</h4>
+<p>Hair Specialist</p>
+</div>
+
+<div class="member">
+<h4>Sophia</h4>
+<p>Makeup Artist</p>
+</div>
+
+<div class="member">
+<h4>Olivia</h4>
+<p>Nail Technician</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Booking -->
+
+<section class="booking">
+
+<h2>Book Appointment</h2>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<input type="date">
+<button>Book Now</button>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 Velvet Glow Salon</p>
+<p>Demo by Shafi Digital Solutions</p>
+
+</footer>
+
+</body>
+</html>
